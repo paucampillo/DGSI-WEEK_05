@@ -1,0 +1,31 @@
+# Python 3.11+ required
+# Core Framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+
+# Database
+sqlmodel==0.0.22
+aiosqlite==0.20.0
+
+# Simulation & Data
+numpy==2.2.1
+
+# Charts (server-side rendering if needed)
+plotly==5.24.1
+
+# HTTP Client for testing
+httpx==0.28.1
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.25.0
+coverage==7.6.10
+
+# Utilities
+python-dotenv==1.0.1
+python-multipart==0.0.20
+
+# Type hints
+typing-extensions==4.12.2

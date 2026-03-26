@@ -1,0 +1,5 @@
+.env
+.env.example
+api_key.md
+node_modules/
+dist/
